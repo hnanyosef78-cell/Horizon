@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://peaceful-halva-9aa89a.netlify.app/sitemap.xml
